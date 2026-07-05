@@ -381,3 +381,14 @@ footer {
         width: 90%;
     }
 }
+#contato p i{
+
+    color:#25D366;
+
+    margin-right:10px;
+
+    width:20px;
+
+    text-align:center;
+
+}
